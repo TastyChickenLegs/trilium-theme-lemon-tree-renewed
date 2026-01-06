@@ -295,3 +295,16 @@ div.note-detail .attachment-content-wrapper pre code, div.note-detail .ck-conten
 .ck-content hr {
 	height: 2px !important;
 }
+
+/* fixes the calendar buttons from being too close together */
+/* Add this to your theme CSS (at the bottom) */
+.calendar-view .calendar-header button {
+    margin: 0 4px !important; /* Increased horizontal spacing */
+    padding: 4px 8px !important; /* Added padding for better touch targets */
+}
+
+/* Fix for day buttons in calendar grid */
+.calendar-view .calendar-day-grid .calendar-day {
+    margin: 2px !important; /* Added spacing between day buttons */
+    min-width: 28px !important; /* Ensures consistent button size */
+}
