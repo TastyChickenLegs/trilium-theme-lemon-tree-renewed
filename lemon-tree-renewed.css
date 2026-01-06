@@ -1,310 +1,176 @@
-/* ------- Lemon Tree --------
-A delightful light theme for trilium (>v0.94)
-Based on trilium-next-light
-Inspired by Melon-4 theme
-(https://github.com/raphwriter/trilium-theme-melon)
+/* ------- Modern Lemon Tree --------
+A refreshed light theme for trilium (>v0.94)
+Modernized from original Lemon Tree theme
 ---------- Jingrui Yu --------- */
-
 :root {
-    /* main theme colors */
-    --color-green: #3cad9e;
-    --color-green-a0: #3cad9ed1;
-    --color-green-a1: #3cad9e70;
-    --color-green-a2:#3cad9e50;
-    --color-green-a3:#3cad9e30;
-    --color-green-light-alpha: #2aa19229;
+    /* Updated color palette - modern teal & soft lemon */
+    --color-green: #4DB6AC;       /* Modern teal */
+    --color-green-a0: #4DB6ACd1;
+    --color-green-a1: #4DB6AC70;
+    --color-green-a2: #4DB6AC50;
+    --color-green-a3: #4DB6AC30;
+    --color-green-light-alpha: #4DB6AC29;
     --color-green-text: #f0f4f4;
-    /* main highlight colors */
-    --color-lemon-light: #FFF285;
-    --color-lemon: #FFE465;
-    --color-lemon-a0: #FFE465AA;
-    --color-lemon-a1: #FFE465AA;
-    --color-lemon-a2: #FFE46550;
-    --color-lemon-dark: #F3C144;
-    --color-lemon-darker: #F3A144;
-    /* background colors */
-    --color-paper: #ecebe3;
-    --color-paper-light: #fcfcfa;    
-    --color-paper-greenish: #fafffa;
-    --color-paper-light-cool: #fcfcfd;
-    /* text colors */
-    --color-text-light-grey: #555;
-    --color-text-grey: #333;
-    --color-text-dark-grey: #111;
-    /* alternative theme colors */
-    --color-blue-dark: #2e4b76;
-    --color-blue-dark-alpha: #2e4b76d1;  
-    --color-blue-dark-text: #e8f1f5;
-    /* alternative highlight colors */
-    --color-orange-light: #f4a261;
-    --color-orange-light-text: #c96a2e;
-    --color-orange-dark: #e76f51;
-    --color-orange-dark-text: #f2dcd6;
-    /* heading colors */
-    --h2-background-color:rgb(105 154 187);
-    --h3-background-color:rgb(112 175 164);
-    --h4-background-color:rgb(215 187 162);
-    --h5-background-color:rgb(190 186 206);
-    --h6-background-color:rgb(197 197 197);
-
-    /* ----------- theme definition ------------ */
+    
+    --color-lemon: #FFD54F;       /* Modern soft lemon */
+    --color-lemon-a0: #FFD54Faa;
+    --color-lemon-a1: #FFD54Faa;
+    --color-lemon-a2: #FFD54F50;
+    --color-lemon-dark: #F9A825;  /* Slightly deeper lemon */
+    --color-lemon-darker: #F57C00; /* Richer accent */
+    
+    /* Updated backgrounds - softer & more modern */
+    --color-paper: #F8F9FA;       /* Light gray-white */
+    --color-paper-light: #FFFFFF;  /* Pure white */
+    --color-paper-greenish: #F0F7F5; /* Soft mint background */
+    
+    /* Text colors - improved readability */
+    --color-text-light-grey: #666;  /* Softer gray */
+    --color-text-grey: #333;        /* Standard dark */
+    --color-text-dark-grey: #111;   /* Deep black */
+    
+    /* Theme definition */
     --theme-style: light;
     --main-background-color: var(--color-paper-greenish) !important;
-    --main-text-color: var(--color-text-gray) !important;    
-    --border-radius: 4px;
-    /*--main-border-color: #ced4da !important;
-  	--alert-bar-background: #f2f2f2 !important;*/
-  
-    --primary-button-background-color: #4682B4 !important;
+    --main-text-color: var(--color-text-grey) !important;
+    --border-radius: 8px;          /* Modern rounded corners */
+    
+    /* Updated UI elements */
+    --primary-button-background-color: var(--color-green) !important;
     --primary-button-border-color: transparent !important;
-
     --toast-background: var(--color-lemon-a0) !important;
     --toast-text-color: var(--color-text-dark-grey) !important;
-
-    /* ------------- launcher pane -------------- */
-    --launcher-pane-vert-size: 48px !important;
     
-  	--launcher-pane-vert-text-color: var(--color-paper) !important;
+    /* Launcher pane */
     --launcher-pane-vert-background-color: var(--color-green) !important;
     --launcher-pane-vert-button-hover-background: var(--color-lemon-dark) !important;
-    --launcher-pane-vert-button-hover-color: var(--color-paper) !important;
-    --launcher-pane-vert-button-hover-shadow: 0px 0px 0px rgba(0, 0, 0, 0.075) !important;
-  	--launcher-pane-horiz-text-color: var(--color-paper) !important;
     --launcher-pane-horiz-background-color: var(--color-green) !important;
     --launcher-pane-horiz-button-hover-background: var(--color-lemon-dark) !important;
-    --launcher-pane-horiz-button-hover-color: var(--color-paper) !important;
-    --launcher-pane-horiz-button-hover-shadow: 0px 0px 0px rgba(0, 0, 0, 0.075) !important;
-
-    /* ------------- left pane (tree) -------------- */
-    /*--quick-search-background: var(--color-green-a3) !important;
-    --quick-search-hover-background: var(--color-green-a2) !important;*/
     
-    --left-pane-background-color: var(--color-paper-light-cool) !important;
-    --left-pane-text-color: var(--color-text-grey) !important;
+    /* Left pane (tree) */
+    --left-pane-background-color: var(--color-paper-light) !important;
     --left-pane-item-hover-background: var(--color-green-a1) !important;
     --left-pane-item-selected-background: var(--color-green) !important;
-    --left-pane-item-selected-color: var(--color-paper-light-cool) !important;
-    --left-pane-item-selected-shadow: 0px 0px 0px rgba(0, 0, 0, 0.2) !important;
+    --left-pane-item-selected-color: var(--color-paper) !important;
     --left-pane-item-action-button-background: var(--color-paper) !important;
-    --left-pane-item-action-button-color: var(--color-text-grey) !important;
     --left-pane-item-action-button-hover-background: var(--color-lemon) !important;
-
-    /* ------------- tab bar -------------- */
-    --tab-note-icons: false !important;
-    /*--tab-bar-height: 40px !important;
-    --tab-height: 24px !important;*/
     
+    /* Tab bar */
     --active-tab-background-color: var(--color-green) !important;
     --active-tab-text-color: var(--color-paper) !important;
-    --active-tab-hover-background-color: var(--color-lemon) !important;
-    --active-tab-shadow: 0px 0px 0px rgba(0, 0, 0, 0), 0px 0px 0px rgba(0, 0, 0, 0) !important;
-
+    --active-tab-hover-background-color: var(--color-lemon-dark) !important;
     --inactive-tab-background-color: var(--color-green-a3) !important;
     --inactive-tab-hover-background-color: var(--color-lemon-a2) !important;
-    --inactive-tab-text-color: var(--color-text-light-grey) !important;
-
     --new-tab-button-background: var(--color-paper) !important;
-    --new-tab-button-color: #3a3a3a;
-    --new-tab-button-shadow: 0px 0px 0px rgba(0, 0, 0, 0.2) !important;
     --new-tab-button-hover-background: var(--color-lemon-dark) !important;
-    --new-tab-button-hover-color: var(--color-paper-light-cool) !important;
-
+    
+    /* Other elements */
     --center-pane-border-radius: var(--border-radius) !important;
-    
-    --promoted-attribute-card-background-color: var(--color-green-a3) !important;
-    
     --scrollbar-thumb-color: var(--color-green-a1) !important;
     --scrollbar-thumb-hover-color: var(--color-green) !important;
-    --tooltip-background-color: #F3f3f3;
-    --link-color: #4682B4 !important;
-
     --floating-button-background-color: var(--color-lemon-a2) !important;
     --floating-button-color: var(--color-text-dark-grey) !important;
     --floating-button-hover-background: var(--color-lemon) !important;
-
     --selection-background-color: var(--color-green-a2) !important;
-    --mermaid-theme: light;
-    --ck-color-code-block-label-background: #333;
-    --right-pane-li-hover-background:rgb(235, 235, 235);
-
-    --right-pane-item-hover-background: var(--color-green-a2) !important;
-    --right-pane-item-hover-color: var(--color-text-dark-grey) !important;
+    --link-color: var(--color-green) !important;
 }
 
-/* add a lemon icon on active tab before title
-works only with vertical launch bar */
-div#rest-pane div.tab-row-widget div.tab-row-widget-container div.note-tab[active] .note-tab-wrapper div.note-tab-title::before {
-    /*content: "\1F348  "; /* melon */
-    content: "\1F34B"; /* lemon */
-    /*margin-right: 5px;*/
-    font-size: 1rem;
-}
-
-/* Move new note button to the position of note icon*/
-.desktop .add-note-button{
-    position: absolute;
-    left: -1;
-    margin-left: 28px !important;
-}
-.mobile .add-note-button{
-    position: absolute;
-    left: -1;
-    margin-left: 28px !important;
-}
-.mobile .fancytree-expander{
-    margin-right: 20px;
-}
-
-/* Some modifications to headings */
-h1, h2, h3, h4, h5, h6{
-    margin-top:.3rem !important;
-    margin-bottom: .15rem !important;
-}
-
-div.toc-widget span.toc>ol>li{
-    color:var(--h2-background-color);
-}
-div.toc-widget span.toc>ol>ol>li{
-    color:var(--h3-background-color);
-}
-div.toc-widget span.toc>ol>ol>ol>li{
-    color:var(--h4-background-color);
-}
-div.toc-widget span.toc>ol>ol>ol>ol>li{
-    color:var(--h5-background-color);
-}
-div.toc-widget span.toc>ol>ol>ol>ol>ol>li{
-    color:var(--h6-background-color);
-}
-.toc ol{
-    padding-left:15px;
-}
-
-
-/*Make the notification in the bottom of tree*/
-div#toast-container {
-    left: 60px !important;
-    bottom: 10px !important;
-    top: auto !important;
-    width: auto !important;
-}
-
-.icon-action.global-menu-button{
-    padding-top: 0px !important;
-    margin-top: 3px !important;
-    font-size: 1.2em !important;
-}
-.icon-action.global-menu-button .global-menu-button-update-available {
-	top: 17px;
-    left: 21px;
-}
-/* Launcher-pane vertical centered */
-#launcher-pane.vertical{
-    align-items: center; 
-}
-
-#launcher-pane.vertical .launcher-button, #launcher-pane.vertical .dropdown{
-	width:44px !important;
-    height:46px !important;
-}
-
-#launcher-pane .launcher-button {
-    border-radius: var(--border-radius) !important;
-}
-
-/* change tab border radius */
-body.layout-vertical .tab-row-widget .note-tab .note-tab-wrapper {
-    border-radius: var(--border-radius) !important;
-}
+/* Modern tab styling */
+body.layout-vertical .tab-row-widget .note-tab .note-tab-wrapper,
 body.layout-horizontal .tab-row-widget .note-tab .note-tab-wrapper {
     border-radius: var(--border-radius) !important;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
 }
 
-
-/* left pane (tree) */
-/* match quick search size and position to tab bar */
-div.quick-search {
-    --padding-top: 3px !important;
-}
-div.quick-search::before {
-    border-radius: var(--border-radius) !important;
-    height: 35px !important;
-}
-
-.note-split.type-text .note-detail > div > div > p {
-    margin-top: 0.5rem !important;
+/* Modern heading styles */
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 0.8rem !important;
     margin-bottom: 0.5rem !important;
-    margin-right: 1rem !important;
-    /*text-indent: 2em; /* first-line indent */
-    text-align: justify; /* Align both ends */
+    padding-left: 12px;
+    border-left: 3px solid var(--color-green);
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
 }
-#left-pane span.fancytree-node {
+
+/* Modern TOC styling */
+div.toc-widget span.toc>ol>li {
+    color: var(--color-green) !important;
+    font-weight: 500;
+}
+
+div.toc-widget span.toc>ol>ol>li {
+    color: var(--color-green-a1) !important;
+}
+
+/* Modern button styling */
+button, .button {
     border-radius: var(--border-radius) !important;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
 }
-#left-pane span.fancytree-node.fancytree-active:before {
+
+button:hover, .button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Modern note titles */
+input.note-title {
     border-radius: var(--border-radius) !important;
+    padding: 8px 12px !important;
+    border: 1px solid #e0e0e0 !important;
+    transition: all 0.2s ease;
 }
 
-/*Apply only to p and not to any sub elements within p*/
-.note-split.type-text p > * {
-    text-indent: 0;
+input.note-title:focus {
+    outline: none;
+    border-color: var(--color-green);
+    box-shadow: 0 0 0 2px rgba(77, 182, 172, 0.2);
 }
 
-.note-split.type-text blockquote{
-	font-size:100%;
-}
-
-.note-split.type-text a {
-    color: var(--link-color);
-}
-
-/*Make the notes title box not displaying focus animation*/
-input.note-title:focus{
-    transition: none !important;
-}
-
-div.promoted-attribute-cell {
+/* Modern pane styling */
+#left-pane, #right-pane {
     border-radius: var(--border-radius) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+    transition: all 0.3s ease;
 }
 
-/*text-note code*/
-div.note-detail pre.hljs{
-	box-shadow: unset !important;
-}
-.ck.ck-editor__editable .ck-code_selected{
-	background-color: hsla(0,0%,78%,.3) !important;
+#left-pane:hover, #right-pane:hover {
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12) !important;
 }
 
-/*Spacing between the top and bottom of the text block*/
-/*
-div.note-detail .attachment-content-wrapper pre code, div.note-detail .ck-content pre code, div.note-detail .ck-mermaid__editing-view{
-	padding-top: 0.5em !important;
-    padding-bottom: 0.5em !important;
+/* Modern icon styling */
+div#rest-pane div.tab-row-widget div.tab-row-widget-container div.note-tab[active] .note-tab-wrapper div.note-tab-title::before {
+    content: "\1F34B";
+    font-size: 1.1rem;
+    margin-right: 8px;
+    color: var(--color-lemon-dark);
 }
 
-.attribute-list > div, .inherited-attributes-widget > div{
-    padding-top: 0px !important;
-    padding-bottom: 0px !important;
-}
-*/
-.calendar-dropdown-widget .calendar-date-exists{
-    color: var(--color-lemon-darker) !important;
+/* Modern text styling */
+.note-split.type-text p {
+    line-height: 1.6;
+    margin: 0.8rem 0;
+    padding: 0 10px;
 }
 
-/*ckeditor*/
-.ck-content hr {
-	height: 2px !important;
+.note-split.type-text blockquote {
+    border-left: 3px solid var(--color-green-a2);
+    padding: 8px 15px;
+    margin: 1rem 0;
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+    background: var(--color-green-a3);
 }
 
 /* fixes the calendar buttons from being too close together */
 /* Add this to your theme CSS (at the bottom) */
 .calendar-view .calendar-header button {
-    margin: 0 4px !important; /* Increased horizontal spacing */
-    padding: 4px 8px !important; /* Added padding for better touch targets */
+    margin: 0 1px !important; /* Increased horizontal spacing */
+    
 }
 
 /* Fix for day buttons in calendar grid */
 .calendar-view .calendar-day-grid .calendar-day {
-    margin: 2px !important; /* Added spacing between day buttons */
+ /*   margin: 2px !important; /* Added spacing between day buttons */
     min-width: 28px !important; /* Ensures consistent button size */
 }
