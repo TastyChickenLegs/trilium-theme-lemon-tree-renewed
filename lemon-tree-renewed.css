@@ -20,7 +20,7 @@ Modernized from original Lemon Tree theme
     --color-lemon-darker: #F57C00; /* Richer accent */
     
     /* Updated backgrounds - softer & more modern */
-    --color-paper: #F8F9FA;       /* Light gray-white */
+    --color-paper: #f3c18f;       /* Light gray-white */
     --color-paper-light: #FFFFFF;  /* Pure white */
     --color-paper-greenish: #F0F7F5; /* Soft mint background */
     
@@ -166,7 +166,7 @@ div#rest-pane div.tab-row-widget div.tab-row-widget-container div.note-tab[activ
 /* Add this to your theme CSS (at the bottom) */
 .calendar-view .calendar-header button {
     margin: 0 1px !important; /* Increased horizontal spacing */
-    
+    padding: 4px 8px !important; /* Added padding for better touch targets */
 }
 
 /* Fix for day buttons in calendar grid */
@@ -174,3 +174,9 @@ div#rest-pane div.tab-row-widget div.tab-row-widget-container div.note-tab[activ
  /*   margin: 2px !important; /* Added spacing between day buttons */
     min-width: 28px !important; /* Ensures consistent button size */
 }
+/* NEW RULE: Selected calendar day styling 
+.calendar-view .calendar-day-grid .calendar-day.selected {
+    background-color: var(--color-lemon-dark) !important;
+    color: var(--color-text-dark-grey) !important;
+    font-weight: bold !important;
+} */
